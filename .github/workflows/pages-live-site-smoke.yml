@@ -1,0 +1,72 @@
+name: OMNI public GitHub Pages live-site smoke
+
+on:
+  push:
+    branches:
+      - main
+      - test/pages-live-site-smoke-2026-12-27
+    paths:
+      - "README.md"
+      - "index.html"
+      - "docs/architecture/production-dsp-implementation-contract.md"
+      - "assets/**"
+      - "images/**"
+      - "fonts/**"
+      - "tests/pages-live-site-smoke.test.mjs"
+      - ".github/workflows/pages-live-site-smoke.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "index.html"
+      - "docs/architecture/production-dsp-implementation-contract.md"
+      - "assets/**"
+      - "images/**"
+      - "fonts/**"
+      - "tests/pages-live-site-smoke.test.mjs"
+      - ".github/workflows/pages-live-site-smoke.yml"
+  workflow_dispatch:
+    inputs:
+      expected_mode:
+        description: "Expected public Pages identity for this verification."
+        required: false
+        type: choice
+        options:
+          - docs
+          - studio
+
+permissions:
+  contents: read
+
+concurrency:
+  group: omni-pages-live-smoke-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  public-site:
+    name: Verify published OMNI Pages identity and browser boot
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SITE_URL: https://kand1ssdexter.github.io/OMNI/
+      EXPECTED_MODE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.expected_mode != '' && github.event.inputs.expected_mode || vars.OMNI_PAGES_EXPECTED_MODE || 'docs' }}
+    steps:
+      - name: Check out the exact workflow revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 22
+
+      - name: Install pinned Playwright and Chromium
+        run: |
+          npm install --no-save --package-lock=false --no-audit --no-fund playwright@1.66.1
+          npx playwright install --with-deps chromium
+
+      - name: Verify public identity and browser contract
+        run: node --test tests/pages-live-site-smoke.test.mjs
