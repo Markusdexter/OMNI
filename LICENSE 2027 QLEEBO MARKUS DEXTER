@@ -1,0 +1,500 @@
+Copyright © 2026 Markus Dexter.
+Qleebo Metacognition Group is a business/project name
+operated by Markus Dexter.
+All rights reserved.
+
+OMNI — PROPRIETARY SOFTWARE, INTELLECTUAL PROPERTY AND PROJECT LICENCE
+
+Version: 1.0 — Draft for legal review
+Effective date: [Date of publication 2026-12-25]
+Project: OMNI — Hierarchical Mixing & Mastering Engineering
+Copyright: © 2026 Qleebo Metacognition Group — Markus Dexter, CEO. All rights reserved.
+Primary repository: https://github.com/KAND1SSDexter/OMNI
+
+⸻
+
+1. Rights holder and licensor
+
+This licence is issued on behalf of:
+
+Qleebo Metacognition Group
+Represented by: Markus Dexter, CEO
+Legal entity name: [Insert registered legal name, if applicable] We dont want to be contacted this way
+Company registration number: [0702953693]
+Registered address: [Hammarbacken 4]
+Contact: [Markus Dexter]
+
+For this licence, the above party is referred to as the Licensor or Rights Holder.
+
+Where Qleebo Metacognition Group is a trading name, project name or business designation rather than a separately incorporated legal person, the rights holder is the individual or legal entity that actually owns the relevant intellectual property rights and has authority to grant this licence.
+
+Nothing in this document transfers ownership of intellectual property to a different person or entity.
+
+2. Purpose and nature of this licence
+
+OMNI is a proprietary audio-engineering and software development project intended to support mixing, restoration, mastering, signal analysis and associated engineering workflows.
+
+This document establishes the conditions under which authorised individuals and organisations may access and use OMNI materials.
+
+This is a proprietary, restricted-use licence.
+
+Unless the Rights Holder gives separate written permission, this licence does not grant open-source rights, commercial exploitation rights, redistribution rights or ownership of any part of OMNI.
+
+All rights not expressly granted are reserved.
+
+3. Definition of OMNI Project Materials
+
+Subject to Section 4, OMNI Project Materials include original material owned or controlled by the Rights Holder, whether published or unpublished, in any medium or format, including:
+
+3.1 Software and source code
+
+* Browser-based OMNI Studio.
+* HTML, CSS, JavaScript and other application source code.
+* Native DSP source code and libraries.
+* Audio processing engines and modules.
+* Mixing, mastering and restoration components.
+* AudioWorklet implementations.
+* Native plug-in and standalone application components.
+* Build scripts, configuration files and development tools.
+* Application interfaces, source files and runtime components.
+* Software architecture and preparatory design materials.
+
+3.2 Audio engineering and DSP
+
+The project includes original implementations and expressions of:
+
+* Hierarchical audio signal routing.
+* Programme-audio, control, detector, analysis and monitoring paths.
+* Stereo processing and Mid/Side processing.
+* Equalisation and dynamic equalisation.
+* Multiband and dynamics processing.
+* Crossover and mono-maker processing.
+* Restoration and noise-processing systems.
+* Denoising, de-clicking, de-hum and dereverberation components.
+* Kick and bass sidechain systems.
+* Harmonic processing, saturation and transient processing.
+* BPM and musical-key analysis.
+* Loudness, true-peak and export-validation implementations.
+* Audio rendering and integrity systems.
+
+3.3 Interfaces and visual materials
+
+* OMNI Studio user interface.
+* Signal Atlas and associated visualisations.
+* Graph layouts, node representations and interface components.
+* Original graphics, icons, diagrams and illustrations.
+* Original visual design, presentation and branding.
+* Interface text, documentation and interaction design.
+
+3.4 Engineering and research materials
+
+* Production DSP Implementation Contract.
+* Engineering specifications and architecture documents.
+* Research catalogues and original technical documentation.
+* Schemas, data structures and configuration formats.
+* Test suites, test fixtures and validation systems.
+* Performance measurements and original engineering reports.
+* Build and deployment workflows.
+* Project planning and development documentation.
+* Original algorithms expressed in source code or other protectable forms.
+* Original technical diagrams, taxonomies and project-specific designs.
+
+3.5 Future developments
+
+This licence also covers future original OMNI materials that the Rights Holder owns or controls and expressly incorporates into the project.
+
+A future project component does not become owned by the Rights Holder merely because it is referenced by OMNI or stored in the repository.
+
+4. Ownership and third-party rights
+
+4.1 Original project materials
+
+The Rights Holder asserts ownership of the original OMNI materials that it has created or lawfully acquired.
+
+Copyright and other applicable intellectual property rights remain with their respective lawful owners.
+
+4.2 Third-party materials
+
+OMNI may interact with or include third-party:
+
+* Libraries and dependencies.
+* Frameworks and development tools.
+* Standards and specifications.
+* Browser and operating-system APIs.
+* Fonts, graphics, datasets and media.
+* External services and integrations.
+* Research publications and referenced materials.
+
+Such materials are not automatically owned by the Rights Holder.
+
+Their respective copyright notices, licences, permissions and restrictions remain in force.
+
+Where a third-party component is distributed with OMNI, its applicable licence terms take precedence for that component if they conflict with this document.
+
+4.3 Contributor materials
+
+A contributor retains ownership of material they independently create unless ownership is transferred through a valid written agreement or applicable law.
+
+A contribution does not automatically become the exclusive property of the Rights Holder merely because it is submitted through GitHub.
+
+The Rights Holder must have an appropriate permission, assignment or other legal basis before distributing third-party contributions as part of OMNI.
+
+4.4 No false ownership claims
+
+Nothing in this licence is intended to claim ownership of:
+
+* General mathematical principles.
+* Scientific facts.
+* Public standards.
+* General engineering techniques.
+* Ideas, procedures or methods as such.
+* Third-party software or independently owned material.
+
+Protection applies to the extent recognised by applicable intellectual property law.
+
+5. Limited licence granted to authorised users
+
+Subject to compliance with this licence, the Rights Holder grants an authorised user a limited, non-exclusive, non-transferable, non-sublicensable and revocable permission to:
+
+1. View publicly accessible OMNI project materials.
+2. Study the documentation and inspect source code.
+3. Evaluate the project for personal, non-commercial purposes.
+4. Run an authorised copy for evaluation and testing.
+5. Build an unmodified local evaluation copy where technically and legally permitted.
+6. Refer to the project in commentary, research or criticism within applicable legal exceptions.
+7. Make legally permitted private evaluation copies.
+
+This permission is limited to the purposes described above.
+
+It does not grant permission to commercially exploit OMNI or distribute modified or unmodified copies outside the expressly permitted circumstances.
+
+6. Restricted activities
+
+Unless separately authorised in writing, users must not:
+
+1. Sell, rent, lease or commercially distribute OMNI or substantial parts of it.
+2. Publish mirrors or alternative distributions of OMNI source code.
+3. Repackage OMNI under another name or brand.
+4. Remove or obscure applicable copyright, ownership or attribution notices.
+5. Claim authorship or ownership of OMNI materials they did not create.
+6. Sublicense, assign or transfer this licence.
+7. Offer OMNI or substantial parts of it as a competing hosted service or commercial product.
+8. Incorporate proprietary OMNI code into another distributed product.
+9. Reproduce substantial original project documentation or visual assets for commercial redistribution.
+10. Use OMNI branding in a way that suggests endorsement, affiliation or official approval without permission.
+11. Circumvent access controls or technical restrictions.
+12. Use confidential or unpublished project materials obtained under restricted access outside the authorised purpose.
+
+These restrictions apply only to the extent permitted by applicable law and do not prohibit conduct that the law expressly permits.
+
+7. Commercial use and separate agreements
+
+Commercial use requires a separate written licence signed or otherwise validly authorised by the Rights Holder.
+
+Commercial use includes, without limitation:
+
+* Incorporating OMNI code into commercial software.
+* Selling OMNI-based applications or plug-ins.
+* Offering OMNI functionality through a paid service.
+* Commercial redistribution or sublicensing.
+* Using proprietary OMNI materials in a commercial product.
+* Integrating proprietary OMNI components into a commercial audio-engineering platform.
+* Commercially exploiting substantial proprietary project assets or documentation.
+
+A commercial agreement may specify:
+
+* Scope of permitted use.
+* Territory.
+* Duration.
+* Distribution rights.
+* Number of users or installations.
+* Source-code access.
+* Modification rights.
+* Sublicensing rights.
+* Royalties, fees or revenue sharing.
+* Support and maintenance.
+* Confidentiality.
+* Ownership of improvements.
+* Termination and post-termination obligations.
+
+No commercial permission is implied by access to a public repository.
+
+8. Modifications and derivative works
+
+The Rights Holder retains rights in original OMNI materials to the extent protected by applicable law.
+
+Unless separately authorised, users may not distribute modifications, derivative works or adapted versions of proprietary OMNI materials.
+
+Where applicable law permits private modification, interoperability work, research or other activity notwithstanding this restriction, this licence does not attempt to remove those statutory rights.
+
+A user does not acquire ownership of the original OMNI material by modifying it.
+
+Ownership of independently created modifications remains subject to applicable law and the rights of all contributors.
+
+No modified version may be represented as an official OMNI release without written authorisation.
+
+9. Artificial intelligence and machine learning
+
+Unless expressly authorised in a separate written agreement, users must not use proprietary OMNI Project Materials for:
+
+* Training or fine-tuning machine-learning models.
+* Creating datasets for model training.
+* Building competing code-generation or DSP models from proprietary source material.
+* Extracting substantial proprietary code or documentation for AI training corpora.
+* Systematically reproducing proprietary project materials through automated generation.
+* Using confidential project materials as model inputs for purposes beyond authorised evaluation.
+
+This section applies only to activities over which the Rights Holder has enforceable rights.
+
+It does not override mandatory statutory exceptions, lawful text-and-data-mining rights, applicable platform terms or other non-waivable legal permissions.
+
+10. Attribution and copyright notices
+
+The following notice may be used on original OMNI materials owned by the Rights Holder:
+
+Copyright © 2026
+Qleebo Metacognition Group
+Markus Dexter, CEO.
+All rights reserved.
+
+Where technically appropriate, the notice may appear in:
+
+* Source-code headers.
+* Documentation.
+* Application information screens.
+* Website footers.
+* Original diagrams and visual materials.
+* Project distribution packages.
+
+Existing third-party notices must remain intact.
+
+The year may be updated for later original contributions without implying that all project material was first created in that later year.
+
+A copyright notice is an ownership notice. It is not, by itself, a transfer of ownership or a grant of an open-source licence.
+
+11. Trademarks and project identity
+
+The names OMNI, Qleebo Metacognition Group, associated logos, project marks and branding are reserved to their respective lawful owners.
+
+This licence does not grant trademark ownership or unrestricted permission to use those marks.
+
+Nominative references, factual descriptions and other uses permitted by applicable trademark law remain unaffected.
+
+No person may falsely imply that their product, organisation, fork or service is an official OMNI product or authorised partner.
+
+12. Patents and inventions
+
+No patent licence is granted under this document.
+
+No permission is granted to use any patent, registered design or other separately protected invention owned or controlled by the Rights Holder unless that permission is expressly provided in a separate written agreement.
+
+This document does not establish that any particular OMNI algorithm or engineering technique is patented.
+
+13. User content and audio files
+
+OMNI may be used with audio recordings, sessions, samples and other content supplied by users.
+
+The user retains whatever rights they hold in their own content.
+
+The user is responsible for ensuring that they have the rights and permissions necessary to import, process, modify and export that content.
+
+Nothing in this licence transfers ownership of user recordings or grants the Rights Holder permission to exploit them.
+
+Unless a separate agreement expressly provides otherwise, the Rights Holder does not acquire rights to a user’s source recordings, processed recordings, musical compositions or session content merely because they are processed using OMNI.
+
+Any future cloud processing, account storage, telemetry or AI service must be governed by appropriate additional privacy and service terms.
+
+14. Privacy and personal data
+
+This licence does not constitute a privacy policy or data-processing agreement.
+
+Where OMNI or an associated service processes personal data, the responsible controller and processors must comply with applicable privacy and data-protection law, including, where applicable:
+
+* The EU General Data Protection Regulation (GDPR).
+* Applicable national implementing legislation.
+* Applicable United Kingdom data-protection law.
+* Applicable United States federal and state privacy laws.
+
+Any collection, storage, transfer or processing of personal data must have an appropriate legal basis and be described in the relevant privacy documentation.
+
+Users must not assume that a copyright licence alone authorises the processing of personal data.
+
+15. Security and responsible use
+
+Users must not intentionally:
+
+* Introduce malicious code into OMNI distributions.
+* Circumvent security controls.
+* Exploit vulnerabilities against systems without authorisation.
+* Misrepresent modified builds as verified official releases.
+* Interfere with other users’ accounts, files or systems.
+
+Good-faith security research and legally protected vulnerability disclosure remain subject to applicable law and any separate security policy.
+
+The Rights Holder may publish a security disclosure policy for the project.
+
+16. Reverse engineering and interoperability
+
+Nothing in this licence is intended to restrict rights that cannot lawfully be restricted.
+
+In particular, applicable law may permit certain acts of decompilation, reverse engineering, interoperability analysis, security research, testing or examination.
+
+Any restriction in this licence is subject to those mandatory statutory permissions and exceptions.
+
+Where permission is required and no statutory exception applies, users must obtain written authorisation before undertaking otherwise prohibited activities.
+
+17. Warranty disclaimer
+
+To the maximum extent permitted by applicable law, OMNI Project Materials are provided “AS IS” and “AS AVAILABLE”.
+
+The Rights Holder does not warrant that:
+
+* The software will operate without interruption.
+* All functions will be available on every device.
+* All audio processing results will meet a particular subjective preference.
+* All measurements will conform to every applicable technical standard.
+* All outputs will be suitable for commercial release.
+* The software will be free of defects or errors.
+* The software will be compatible with every browser, operating system, DAW or audio device.
+* Every prototype or experimental feature will remain available.
+
+OMNI is an engineering project. A passing test, successful build or deployment does not by itself establish professional mastering certification, perceptual superiority, standards compliance or production readiness.
+
+Nothing in this section excludes a warranty or statutory right that cannot legally be excluded.
+
+18. Limitation of liability
+
+To the maximum extent permitted by applicable law, the Rights Holder shall not be liable for indirect, incidental, special, punitive or consequential damages arising from use of or inability to use OMNI.
+
+This includes, where legally excludable:
+
+* Loss of profits.
+* Loss of business opportunities.
+* Loss of anticipated savings.
+* Loss of data.
+* Loss of recordings or project files.
+* Business interruption.
+* Third-party service interruption.
+* Audio-production or mastering losses.
+
+Nothing in this licence excludes or limits liability where such exclusion or limitation is prohibited by applicable law, including liability for fraud, intentional misconduct or other non-excludable liability.
+
+Where mandatory law requires a different allocation of liability, that law prevails.
+
+19. Indemnification
+
+To the extent permitted by applicable law, a user who materially breaches this licence and causes third-party claims through their unauthorised exploitation or redistribution of OMNI shall be responsible for losses directly attributable to that breach.
+
+This section does not impose an indemnity for claims caused by the Rights Holder’s own breach, unlawful conduct or non-excludable liability.
+
+No consumer is required by this section to surrender mandatory statutory rights.
+
+20. Suspension and termination
+
+This licence remains effective while the user complies with its conditions.
+
+The Rights Holder may terminate an individual user’s permission where:
+
+1. The user materially breaches this licence.
+2. The user commercially exploits proprietary materials without permission.
+3. The user materially misrepresents ownership or official project status.
+4. The user uses confidential materials outside the authorised scope.
+
+Where appropriate, the Rights Holder will provide notice and a reasonable opportunity to remedy a remediable breach.
+
+Upon termination, the user must stop activities that depend on the terminated permission and, where legally required, cease retaining or distributing unauthorised copies.
+
+Termination does not extinguish rights or obligations that accrued before termination.
+
+Third-party licences and mandatory statutory rights remain unaffected.
+
+21. Changes to the licence
+
+The Rights Holder may publish updated versions of this licence.
+
+Each version must identify its version number and effective date.
+
+A new version does not automatically rewrite agreements already entered into under an earlier version unless the parties validly agree otherwise or applicable law provides otherwise.
+
+The version expressly accepted by a user governs that user’s agreement, subject to mandatory law.
+
+22. Governing law and jurisdiction
+
+This licence shall be governed by the laws of Sweden, subject to applicable mandatory rules of international and European law.
+
+Disputes between business users and the Rights Holder shall be submitted to the competent courts of Sweden, subject to mandatory jurisdiction rules.
+
+Where the user qualifies as a consumer, this section does not remove any mandatory consumer protections, jurisdictional rights or applicable law that cannot be waived by contract.
+
+In particular, a choice of Swedish law must not deprive a qualifying EU consumer of mandatory protections available under the law that would otherwise apply to that consumer.
+
+Nothing in this section prevents a party from seeking urgent protective relief in a court with proper jurisdiction where permitted by law.
+
+23. Severability
+
+If any provision of this licence is found invalid, unlawful or unenforceable, that provision shall be limited or severed only to the extent necessary.
+
+The remaining provisions shall continue in force where legally possible.
+
+The invalid provision shall not be interpreted as invalidating the entire licence if the remainder can reasonably operate independently.
+
+24. No waiver
+
+Failure or delay by the Rights Holder to exercise a right under this licence does not constitute a waiver of that right.
+
+A waiver must be expressly given by an authorised representative.
+
+25. Assignment
+
+Users may not assign or transfer this licence without prior written permission.
+
+The Rights Holder may transfer its rights and obligations to a lawful successor or acquiring entity, provided that such transfer is permitted by applicable law and does not remove mandatory user protections.
+
+26. Entire agreement
+
+This licence constitutes the complete agreement concerning the permissions it grants for OMNI Project Materials, unless a separate signed agreement expressly supplements or replaces it.
+
+It does not replace:
+
+* Third-party software licences.
+* GitHub’s Terms of Service.
+* Privacy policies.
+* Data-processing agreements.
+* Separate commercial licences.
+* Contributor agreements.
+* Applicable statutory rights.
+
+If a separate written commercial agreement conflicts with this licence, the separate agreement prevails for the subject matter it expressly covers.
+
+27. Contact and permissions
+
+Requests for commercial use, redistribution, partnership, integration, sublicensing, source-code access or other permissions must be submitted to:
+
+Qleebo Metacognition Group
+Attention: Markus Dexter, CEO
+Email: [Insert official licensing email]
+Address: [Insert legal contact address]
+
+Written permission must identify the relevant OMNI components, permitted activities, territory, duration and any applicable conditions.
+
+No informal discussion, repository access or public availability constitutes commercial permission.
+
+⸻
+
+COPYRIGHT AND RIGHTS NOTICE
+
+OMNI — Hierarchical Mixing & Mastering Engineering
+
+Copyright © 2026
+Qleebo Metacognition Group
+Markus Dexter, CEO.
+All rights reserved.
+
+Original OMNI Project Materials are proprietary unless expressly identified otherwise.
+
+Third-party materials remain subject to their respective ownership and licence terms.
+
+No commercial use, redistribution, sublicensing or derivative distribution is authorised except where expressly permitted by this licence, a separate written agreement or applicable law.
+
+Licence version: 1.0.0 
+Official project repository: https://github.com/KAND1SSDexter/OMNI
